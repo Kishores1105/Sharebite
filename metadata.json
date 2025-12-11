@@ -1,0 +1,7 @@
+{
+  "name": "Share Bite",
+  "description": "A centralized platform connecting restaurants and grocery stores with shelters to redistribute surplus food, featuring real-time tracking and AI-powered logistics optimization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
